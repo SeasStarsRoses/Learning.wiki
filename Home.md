@@ -14,6 +14,9 @@
   - [Rule 6: Modesty](#rule-6-modesty)
   - [Rule 7: Joy](#rule-7-joy)
 - [III. Bibliography](#iii-bibliography)
+  - [Independent learning with multimedia in vocational education](#independent-learning-with-multimedia-in-vocational-education)
+  - [Timeless and Modern: The Seven Golden Study Rules of St. Bernard of Siena)](#timeless-and-modern-the-seven-golden-study-rules-of-st-bernard-of-siena))
+
 ***
 # I. Introduction
 ***
@@ -26,8 +29,19 @@ Students often ask themselves, how do I study 'correctly'? Then the Franciscan p
 ## Rule 2: Separation
 ***
 ## Rule 3: Rest
+<a href="url"><img src="https://cdn.pixabay.com/photo/2017/08/03/11/17/people-2575664_960_720.jpg" width="960" height="640"></a><br>
+License: [Creative Commons 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode)<br>
 ### 3.1 Breaks
-Take breaks regularly during learning. Especially do not watch TV or play Games on your tablet directly after learning, better take a walk or sleep. The brain is learning in the rest periods.
+Take breaks regularly during learning. Especially do not watch TV or play Games on your tablet directly after learning, better take a walk or sleep. The brain is learning during the rest periods.<br>
+The following table contains a suggestion about the learning break times:<sup>[See](https://github.com/SeasStarsRoses/Learning/wiki/Home/_edit#iii-bibliography)</sup>
+***
+| No   | Pause Type            | Duration of the learning phase           | Duration of the break  | Break Activities   
+| ---: | -------------         | :-------------                           | :-----                 | :---------- |
+| 1    | Interruption          | According to need                        | 1 min                  | Recline             
+| 2    | Mini break            | After 30 min                             | 5 min                  | Free exercises             
+| 3    | Coffee break          | After 2 hours                            | 15 - 20 min            | Drink water, eat an apple             
+| 4      | Rest break          | After 4 hours                            | 60 - 120 min           | Eating, sleeping ...             
+***
 ### 3.2 Motion
 Move your body, when possible in the nature:
 * The brain will get oxygen, which helps to work well. 
@@ -45,7 +59,17 @@ Clean your desk. If you have no order on your desk, then you have no order in yo
 ## Rule 7: Joy
 ***
 # III. Bibliography 
+## Independent learning with multimedia in vocational education
+Selbständiges Lernen mit Multimedia in der Berufsausbildung
+* Article: `Selbständiges Lernen mit Multimedia in der Berufsausbildung, Mediendidaktische Gestaltungsaspekte interaktiver Lernsysteme (Independent learning with multimedia in vocational training, media didactic design aspects of interactive learning systems)`
+* [URL](http://www.diss.fu-berlin.de/diss/servlets/MCRFileNodeServlet/FUDISS_derivate_000000002076/03_Teil1_Kap1_SelbstaendigesLernen.pdf]
+* Table: 
+  * Lernpausen (Quelle: Metzig & Schuster 1996, S.38 nach Rückriem et al. (1977, S.51) )
+  * Learning breaks (source: Metzig and Schuster 1996, p.38 after Rückriem et al. (1977, p.51))
+## Timeless and Modern: The Seven Golden Study Rules of St. Bernard of Siena
 * Article: `Zeitlos und modern: Die sieben goldenen Studienregeln des hl. Bernhard von Siena (Timeless and Modern: The Seven Golden Study Rules of St. Bernard of Siena)`
 * Publisher: `Studentenzeitschrift der Universität Mannheim (Student magazine of the University of Mannheim)`
 * Author: `Reinhard Krause`
 * Published: `July, 1994`
+
+
